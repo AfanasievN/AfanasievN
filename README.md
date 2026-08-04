@@ -1,11 +1,11 @@
 # Nikita Afanasiev — Head of Mobile & Engineering Manager
 
-**React Native Developer · AI Mobile Developer · Full-stack Developer · AI Backend Developer**<br />
+**React Native Developer · Capacitor Plugin Developer · AI Mobile Developer · Full-stack Developer**<br />
 **Mobile Architect · AI Frontend Developer**
 
 As an Engineering Manager, React Native Developer, and AI Mobile Developer, I build mobile and
 frontend products, engineering teams, and platform capabilities that scale. My background combines
-hands-on React Native, React, Next.js, and native development with architecture, AI-assisted
+hands-on React Native, Capacitor, React, Next.js, and native development with architecture, AI-assisted
 delivery, DevSecOps, Node.js backend systems, and engineering leadership.
 
 > **Open to consulting and collaboration.** I help teams launch, scale, stabilize, or modernize
@@ -18,6 +18,7 @@ delivery, DevSecOps, Node.js backend systems, and engineering leadership.
 ## Expertise
 
 [![React Native Developer](https://img.shields.io/badge/React%20Native-Developer-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/topics/react-native)
+[![Capacitor](https://img.shields.io/badge/Capacitor-Plugin%20Developer-119EFF?style=flat-square&logo=capacitor&logoColor=white)](https://github.com/topics/capacitor)
 [![AI Mobile Developer](https://img.shields.io/badge/AI%20Mobile-Developer-006D77?style=flat-square)](https://github.com/topics/mobile-ai)
 [![AI Frontend Developer](https://img.shields.io/badge/AI%20Frontend-Developer-C95736?style=flat-square)](https://github.com/topics/ai-frontend)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/topics/typescript)
@@ -46,7 +47,7 @@ delivery, DevSecOps, Node.js backend systems, and engineering leadership.
 
 ## What I focus on
 
-- **Mobile architecture:** React Native platforms, monorepos, native Android/iOS modules, SDK integrations
+- **Mobile architecture:** React Native platforms, Capacitor plugins, monorepos, native Android/iOS modules, SDK integrations
 - **Engineering management:** strategy, hiring, mentoring, career development, and team effectiveness
 - **Delivery at scale:** CI/CD, Mobile GitOps, release management, quality gates, and automation
 - **Security and reliability:** Secure SDLC, SAST, dependency analysis, observability, and performance
@@ -90,6 +91,17 @@ training foundation models or conducting ML research.
 
 ## Featured open source
 
+### [Capacitor Token Vault](https://github.com/AfanasievN/capacitor-token-vault)
+
+A focused, zero-runtime-dependency Capacitor 8 plugin for storing refresh tokens with iOS Keychain
+and Android Keystore. It provides a deliberately small API, platform-specific security defaults,
+native ownership tests, CI, and CodeQL analysis.
+
+[![npm](https://img.shields.io/npm/v/capacitor-token-vault?label=npm&color=CB3837)](https://www.npmjs.com/package/capacitor-token-vault)
+[![CI](https://github.com/AfanasievN/capacitor-token-vault/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AfanasievN/capacitor-token-vault/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/AfanasievN/capacitor-token-vault/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/AfanasievN/capacitor-token-vault/actions/workflows/codeql.yml)
+[![license](https://img.shields.io/badge/license-MIT-006D77)](https://github.com/AfanasievN/capacitor-token-vault/blob/main/LICENSE)
+
 ### [React Native Device Risk Signals](https://github.com/AfanasievN/react-native-device-risk-signals)
 
 An open-source React Native TurboModule for collecting raw device intelligence on Android and iOS.
@@ -103,6 +115,7 @@ hardware, locale, application, and runtime signals—without assigning a client-
 ## React Native, AI mobile, full-stack, and Node.js consulting
 
 - Audit or design a React Native application and mobile platform architecture
+- Design and ship secure Capacitor plugins backed by native iOS and Android capabilities
 - Build AI-enabled mobile features and integrate existing AI APIs into iOS and Android products
 - Build an AI-enabled frontend prototype or production React / Next.js application
 - Design or implement a Node.js API, BFF, integration layer, or PostgreSQL-backed service
@@ -122,18 +135,18 @@ need engineering help,
 
 ### What does Nikita Afanasiev specialize in?
 
-React Native development, AI mobile development, Node.js backend development, full-stack product
+React Native and Capacitor development, AI mobile development, Node.js backend development, full-stack product
 delivery, mobile platform architecture, AI frontend development, engineering leadership, and DevSecOps.
 
 ### What types of projects can Nikita help with?
 
-React Native and native mobile applications, AI-enabled iOS and Android experiences, React and
+React Native, Capacitor, and native mobile applications, AI-enabled iOS and Android experiences, React and
 Next.js frontends, Node.js APIs and BFF services, PostgreSQL-backed products, full-stack MVPs,
 mobile platform modernization, performance, stability, and release automation.
 
 ### Is Nikita available for consulting or collaboration?
 
-Yes. I am open to React Native development, AI mobile development, Node.js backend and full-stack
+Yes. I am open to React Native and Capacitor development, AI mobile development, Node.js backend and full-stack
 projects, mobile architecture, AI frontend, engineering leadership, and delivery consulting. Contact
 me through
 [Telegram](https://t.me/afanasievn) or
