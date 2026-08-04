@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://github.com/AfanasievN#person",
+  "name": "Nikita Afanasiev",
+  "url": "https://github.com/AfanasievN",
+  "mainEntityOfPage": "https://github.com/AfanasievN",
+  "description": "Head of Mobile, Engineering Manager, and hands-on mobile architect specializing in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.",
+  "jobTitle": [
+    "Head of Mobile",
+    "Engineering Manager",
+    "Mobile Architect"
+  ],
+  "sameAs": [
+    "https://github.com/AfanasievN",
+    "https://www.linkedin.com/in/afanasievn/",
+    "https://t.me/afanasievn"
+  ],
+  "knowsAbout": [
+    "React Native",
+    "Capacitor",
+    "iOS development",
+    "Android development",
+    "Mobile architecture",
+    "Mobile platform engineering",
+    "Mobile application security",
+    "Mobile DevSecOps",
+    "TypeScript",
+    "Node.js",
+    "Engineering management",
+    "AI-assisted software delivery"
+  ]
+}

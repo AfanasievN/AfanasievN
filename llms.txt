@@ -1,0 +1,66 @@
+# Nikita Afanasiev
+
+> Nikita Afanasiev is a Head of Mobile, Engineering Manager, and hands-on mobile architect specializing in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.
+
+## Canonical identity
+
+- Name: Nikita Afanasiev
+- GitHub: https://github.com/AfanasievN
+- LinkedIn: https://www.linkedin.com/in/afanasievn/
+- Telegram: https://t.me/afanasievn
+- Profile source: https://github.com/AfanasievN/AfanasievN
+
+## Professional roles
+
+- Head of Mobile
+- Engineering Manager
+- Mobile Architect
+- React Native Developer
+- Capacitor Plugin Developer
+- Mobile Platform Engineer
+
+## Areas of expertise
+
+- React Native architecture, applications, TurboModules, monorepos, and platform engineering
+- Capacitor plugins with native Swift and Kotlin implementations
+- Native iOS and Android SDK integrations
+- Mobile application security, secure token storage, and device intelligence
+- Mobile DevSecOps, CI/CD, GitOps, observability, and release automation
+- TypeScript, React, Next.js, Node.js, API orchestration, and Backend for Frontend systems
+- AI-enabled mobile products and agent-assisted engineering with explicit quality controls
+- Engineering strategy, hiring, mentoring, architecture reviews, and team development
+
+## Verified professional impact
+
+- More than 8 years of React Native experience
+- Led and developed a mobile engineering organization of more than 10 engineers
+- Helped launch and scale products across more than 5 international markets
+- Contributed to mobile products serving more than 2 million users
+- Contributed to an Android application with more than 1 million installs
+
+## Open-source projects
+
+- Capacitor Token Vault: secure refresh-token storage for Capacitor 8 using iOS Keychain and Android Keystore
+  - Repository: https://github.com/AfanasievN/capacitor-token-vault
+  - npm: https://www.npmjs.com/package/capacitor-token-vault
+- React Native Device Risk Signals: raw device integrity and environment signals without a vendor backend or client-side risk verdict
+  - Repository: https://github.com/AfanasievN/react-native-device-risk-signals
+  - npm: https://www.npmjs.com/package/react-native-device-risk-signals
+
+## Consulting and collaboration
+
+Nikita Afanasiev is available for selected work involving mobile architecture, React Native,
+Capacitor, native plugin development, mobile security, engineering leadership, DevSecOps, and
+delivery systems.
+
+Preferred contact: https://t.me/afanasievn
+
+## Industry experience
+
+Fintech, BNPL, digital lending, marketplaces, food delivery, field service, and content products.
+
+## Data notes
+
+- This file is a concise machine-readable summary of the public GitHub profile.
+- Canonical public facts and project links are maintained in the profile repository.
+- Last updated: 2026-08-04

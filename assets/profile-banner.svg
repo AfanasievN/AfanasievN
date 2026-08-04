@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
+  <title id="title">Nikita Afanasiev, Head of Mobile and mobile architect</title>
+  <desc id="description">Personal banner for Nikita Afanasiev, specializing in React Native, Capacitor, mobile architecture, open source, and engineering leadership.</desc>
+  <!-- Palette source: background oklch(0.13 0 0), surface oklch(0.20 0.012 18), ink oklch(0.97 0 0), muted oklch(0.76 0.012 18), primary oklch(0.58 0.22 5), accent oklch(0.80 0.14 65). Static colors are used for broad SVG renderer compatibility. -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .name { font-size: 58px; font-weight: 760; letter-spacing: -1.5px; fill: #f6f6f6; }
+    .role { font-size: 25px; font-weight: 520; fill: #f6f6f6; }
+    .meta { font-size: 16px; font-weight: 620; letter-spacing: 1.4px; fill: #bcb7b8; }
+  </style>
+
+  <rect width="1280" height="360" rx="16" fill="#111111" />
+  <path d="M1015 -118 A350 350 0 0 1 1318 280" fill="none" stroke="#d72648" stroke-width="104" />
+  <circle cx="1142" cy="221" r="92" fill="#241d1e" />
+  <circle cx="1142" cy="221" r="24" fill="#f2ad45" />
+  <path d="M1062 221H930M1222 221H1278M1142 141V66M1142 301V358" stroke="#bcb7b8" stroke-width="2" opacity="0.72" />
+  <circle cx="930" cy="221" r="7" fill="#d72648" />
+  <circle cx="1142" cy="66" r="7" fill="#d72648" />
+
+  <text x="74" y="90" class="meta">MOBILE SYSTEMS / OPEN SOURCE / ENGINEERING LEADERSHIP</text>
+  <text x="70" y="177" class="name">NIKITA AFANASIEV</text>
+  <text x="74" y="226" class="role">Head of Mobile and hands-on mobile architect</text>
+  <text x="74" y="296" class="meta">REACT NATIVE / CAPACITOR / IOS / ANDROID / DEVSECOPS</text>
+</svg>
