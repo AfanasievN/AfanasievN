@@ -4,12 +4,16 @@
 
 # Nikita Afanasiev | Head of Mobile, React Native and Capacitor Architect
 
-I am a Head of Mobile, Engineering Manager, and hands-on mobile architect specializing in
-React Native, Capacitor, native iOS and Android development, TypeScript, Node.js, mobile security,
-DevSecOps, and AI-assisted engineering.
+I am a Head of Mobile, Engineering Manager, and hands-on mobile architect with **10+ years in
+technology and product development**. I specialize in React Native, Capacitor, native iOS and
+Android development, TypeScript, Node.js, mobile security, DevSecOps, and AI-assisted engineering.
+
+I currently lead Mobile Engineering at [Fingular](https://fingular.com/), shaping mobile strategy,
+platform architecture, engineering effectiveness, delivery systems, and team growth for fintech,
+BNPL, and digital lending products across international markets.
 
 I help startups and product teams design, ship, stabilize, and scale secure mobile applications,
-native modules, SDK integrations, and shared mobile platforms.
+native modules, SDK integrations, Backend for Frontend services, and shared mobile platforms.
 
 <p align="center">
   <a href="https://t.me/afanasievn"><strong>Discuss a project</strong></a>
@@ -40,12 +44,13 @@ control over security decisions.
 
 ## Selected impact
 
+- **10+ years** building technology products, engineering teams, and delivery systems
 - **8+ years with React Native**, from senior hands-on development to Head of Mobile
 - Led and developed a mobile engineering organization of **10+ engineers**
 - Helped launch and scale products across **5+ international markets**
 - Contributed to mobile products serving **2M+ users**, including an Android app with **1M+ installs**
-- Built shared mobile platforms, monorepos, reusable libraries, and standardized delivery workflows
-- Introduced Mobile DevSecOps, CI/CD, GitOps, observability, and release automation
+- Built shared mobile platforms, monorepos, reusable libraries, BFF foundations, and standardized delivery workflows
+- Introduced Mobile DevSecOps, CI/CD, GitOps, observability, release trains, and delivery automation
 
 ## Mobile engineering expertise
 
