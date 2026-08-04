@@ -5,7 +5,7 @@
   "name": "Nikita Afanasiev",
   "url": "https://github.com/AfanasievN",
   "mainEntityOfPage": "https://github.com/AfanasievN",
-  "description": "Head of Mobile, Engineering Manager, and hands-on mobile architect specializing in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.",
+  "description": "Head of Mobile, Engineering Manager, and hands-on mobile architect with more than 10 years of experience building technology products, engineering teams, and secure mobile platforms. Specializes in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.",
   "jobTitle": [
     "Head of Mobile",
     "Engineering Manager",
@@ -28,6 +28,16 @@
     "TypeScript",
     "Node.js",
     "Engineering management",
-    "AI-assisted software delivery"
-  ]
+    "AI-assisted software delivery",
+    "Backend for Frontend",
+    "Mobile GitOps",
+    "Fintech",
+    "BNPL",
+    "Digital lending"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Fingular",
+    "url": "https://fingular.com/"
+  }
 }

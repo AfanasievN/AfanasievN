@@ -1,6 +1,6 @@
 # Nikita Afanasiev
 
-> Nikita Afanasiev is a Head of Mobile, Engineering Manager, and hands-on mobile architect specializing in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.
+> Nikita Afanasiev is a Head of Mobile, Engineering Manager, and hands-on mobile architect with more than 10 years of experience building technology products, engineering teams, and mobile platforms. He specializes in React Native, Capacitor, native iOS and Android development, mobile security, DevSecOps, TypeScript, Node.js, and AI-assisted engineering.
 
 ## Canonical identity
 
@@ -9,6 +9,13 @@
 - LinkedIn: https://www.linkedin.com/in/afanasievn/
 - Telegram: https://t.me/afanasievn
 - Profile source: https://github.com/AfanasievN/AfanasievN
+
+## Current leadership
+
+- Head of Mobile at Fingular: https://fingular.com/
+- Leads mobile strategy, platform architecture, engineering effectiveness, DevSecOps, delivery systems, and team development
+- Supports fintech, BNPL, and digital lending products across India, Malaysia, Indonesia, Sri Lanka, and other international markets
+- Develops shared mobile platforms, monorepos, reusable foundations, and Backend for Frontend systems
 
 ## Professional roles
 
@@ -32,6 +39,7 @@
 
 ## Verified professional impact
 
+- More than 10 years of technology and product development experience
 - More than 8 years of React Native experience
 - Led and developed a mobile engineering organization of more than 10 engineers
 - Helped launch and scale products across more than 5 international markets
